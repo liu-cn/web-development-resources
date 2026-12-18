@@ -491,6 +491,7 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [SEOTester](https://seotest.me/)                         |
 | [CORS-Tester](https://cors-error.dev/cors-tester/)       |
 | [Foglift](https://foglift.io)                            |
+| [Qiayan Robots.txt Generator](https://tools.qiayanai.com/tools/robots-txt-generator/) |
 
 [⬆ back to top](#table-of-contents)
 
